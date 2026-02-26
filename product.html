@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <style>
+        body {
+            background-color: #fff8f5;
+            color: #333;
+        }
+
+        .text {
+            text-align: center;
+            padding: 2rem;
+            background-color: #ffedf0;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+
+        .text h1 {
+            padding-top: 3%;
+            font-size: 2rem;
+            color: #ff0000;
+        }
+
+        .products-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+            padding: 2rem;
+            max-width: 1200px;
+            margin: auto;
+        }
+
+        .product-card {
+            background-color: #fff;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            transition: transform 0.3s, box-shadow 0.3s;
+            cursor: pointer;
+            position: relative;
+        }
+
+        .product-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 10px 20px rgba(0,0,0,0.15);
+        }
+
+        .product-card img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+            transition: transform 0.3s;
+        }
+
+        .product-card:hover img {
+            transform: scale(1.1);
+        }
+
+        .product-info {
+            padding: 1rem;
+            text-align: center;
+        }
+
+        .product-info h3 {
+            margin-bottom: 0.5rem;
+            font-size: 1.2rem;
+            color: #ff0000;
+        }
+
+        .product-info p {
+            font-size: 0.9rem;
+            margin-bottom: 1rem;
+        }
+
+        .product-info .price {
+            font-weight: bold;
+            font-size: 1.1rem;
+            color: #ff0000;
+        }
+
+        .icons {
+            display: flex;
+            justify-content: center;
+            gap: 1rem;
+            margin-top: 0.5rem;
+        }
+
+        .icons i {
+            color: #ff0000;
+            font-size: 1.2rem;
+            transition: transform 0.3s;
+        }
+
+        .icons i:hover {
+            transform: scale(1.3);
+        }
+
+        /* Button Animation */
+        .btn {
+            display: inline-block;
+            padding: 0.6rem 1.2rem;
+            background-color: #ff0000;
+            color: #fff;
+            border-radius: 25px;
+            text-decoration: none;
+            transition: background 0.3s, transform 0.3s;
+        }
+
+        .btn:hover {
+            background-color: #ff0000;
+            transform: scale(1.05);
+        }
+
+        @media (max-width: 600px) {
+            .product-card img {
+                height: 180px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">Clothing Shop</div>
+                <ul id="menu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="product.html">Products</a></li>
+                <li><a href="reviews.html">Reviews</a></li>
+                <li><a href="sevice.html">Services</a></li>
+                <li><a href="FAQ.html">FAQ</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                </ul>
+            <div class="menu-toggle" onclick="toggleMenu()"><i class="fas fa-bars"></i></div>
+        </nav>
+    </header>
+    
+    <div class="text">
+        <h1>Our Cloths</h1>
+        <p>Beautifully crafted Cloths for every occasion</p>
+    </div>
+
+    <div class="products-container">
+        <!-- Product Card Template -->
+        <div class="product-card">
+            <img src="img/producs--1.jpg" alt="Rose Bouquet">
+            <div class="product-info">
+                <h3>Dickies Pants</h3>
+                <div class="price">$29.99</div>
+                <div class="icons">
+                    <i class="fa-regular fa-heart"></i>
+                    <i class="fa-solid fa-cart-shopping"></i>
+                </div>
+            </div>
+        </div>
+
+        <div class="product-card">
+            <img src="img/products-2.jpg" alt="Tulip Bouquet">
+            <div class="product-info">
+                <h3>Dickies Pants</h3>
+                <div class="price">$25.99</div>
+                <div class="icons">
+                    <i class="fa-regular fa-heart"></i>
+                    <i class="fa-solid fa-cart-shopping"></i>
+                </div>
+            </div>
+        </div>
+
+        <div class="product-card">
+            <img src="img/products-3.jpg" alt="Lily Bouquet">
+            <div class="product-info">
+                <h3>Dickies Pants</h3>
+                <div class="price">$32.50</div>
+                <div class="icons">
+                    <i class="fa-regular fa-heart"></i>
+                    <i class="fa-solid fa-cart-shopping"></i>
+                </div>
+            </div>
+        </div>
+
+        <div class="product-card">
+            <img src="img/products-4.jpg" alt="Orchid Bouquet">
+            <div class="product-info">
+                <h3>Dickies Jort</h3>
+                <div class="price">$45.00</div>
+                <div class="icons">
+                    <i class="fa-regular fa-heart"></i>
+                    <i class="fa-solid fa-cart-shopping"></i>
+                </div>
+            </div>
+        </div>
+
+        <div class="product-card">
+            <img src="img/products-5.jpg" alt="Daisy Bouquet">
+            <div class="product-info">
+                <h3>Dickies Jort</h3>
+                <div class="price">$20.99</div>
+                <div class="icons">
+                    <i class="fa-regular fa-heart"></i>
+                    <i class="fa-solid fa-cart-shopping"></i>
+                </div>
+            </div>
+        </div>
+
+        <div class="product-card">
+            <img src="img/products-6.jpg" alt="Sunflower Bouquet">
+            <div class="product-info">
+                <h3>Jnco shorts</h3>
+                <div class="price">$28.50</div>
+                <div class="icons">
+                    <i class="fa-regular fa-heart"></i>
+                    <i class="fa-solid fa-cart-shopping"></i>
+                </div>
+            </div>
+        </div>
+
+        <div class="product-card">
+            <img src="img/products-7.jpg" alt="Peony Bouquet">
+            <div class="product-info">
+                <h3>Jnco shorts</h3>
+                <div class="price">$39.99</div>
+                <div class="icons">
+                    <i class="fa-regular fa-heart"></i>
+                    <i class="fa-solid fa-cart-shopping"></i>
+                </div>
+            </div>
+        </div>
+
+        <div class="product-card">
+            <img src="img/products-8.jpg" alt="Lavender Bouquet">
+            <div class="product-info">
+                <h3>Jnco shorts</h3>
+                <div class="price">$27.99</div>
+                <div class="icons">
+                    <i class="fa-regular fa-heart"></i>
+                    <i class="fa-solid fa-cart-shopping"></i>
+                </div>
+            </div>
+        </div>
+
+        <div class="product-card">
+            <img src="img/products-9.jpg" alt="Carnation Bouquet">
+            <div class="product-info">
+                <h3>Chrome hearts hoodie full zip</h3>
+                <div class="price">$23.99</div>
+                <div class="icons">
+                    <i class="fa-regular fa-heart"></i>
+                    <i class="fa-solid fa-cart-shopping"></i>
+                </div>
+            </div>
+        </div>
+
+        <div class="product-card">
+            <img src="img/products-10.jpg" alt="Mixed Flowers">
+            <div class="product-info">
+                <h3>Carhartt Long sleeve</h3>
+                <div class="price">$35.50</div>
+                <div class="icons">
+                    <i class="fa-regular fa-heart"></i>
+                    <i class="fa-solid fa-cart-shopping"></i>
+                </div>
+            </div>
+        </div>
+
+        <div class="product-card">
+            <img src="img/products-11.jpg" alt="Pink Rose Bouquet">
+            <div class="product-info">
+                <h3>Carhartt Long sleeve</h3>
+                <div class="price">$31.00</div>
+                <div class="icons">
+                    <i class="fa-regular fa-heart"></i>
+                    <i class="fa-solid fa-cart-shopping"></i>
+                </div>
+            </div>
+        </div>
+
+        <div class="product-card">
+            <img src="img/products-12.jpg" alt="White Flowers Bouquet">
+            <div class="product-info">
+                <h3>ESSENTIALS FEAR OF GOD Hoodie</h3>
+                <div class="price">$29.50</div>
+                <div class="icons">
+                    <i class="fa-regular fa-heart"></i>
+                    <i class="fa-solid fa-cart-shopping"></i>
+                </div>
+            </div>
+        </div>
+
+        <div class="product-card">
+            <img src="img/products-13.jpg" alt="Blue Flowers Bouquet">
+            <div class="product-info">
+                <h3>A BATHING APE HOODIE</h3>
+                <div class="price">$40.00</div>
+                <div class="icons">
+                    <i class="fa-regular fa-heart"></i>
+                    <i class="fa-solid fa-cart-shopping"></i>
+                </div>
+            </div>
+        </div>
+
+        <div class="product-card">
+            <img src="img/products-14.jpg" alt="Exotic Bouquet">
+            <div class="product-info">
+                <h3>PATAGONIA SWEATSHIRT</h3>
+                <div class="price">$55.00</div>
+                <div class="icons">
+                    <i class="fa-regular fa-heart"></i>
+                    <i class="fa-solid fa-cart-shopping"></i>
+                </div>
+            </div>
+        </div>
+
+        <div class="product-card">
+            <img src="img/products-15.jpg" alt="Romantic Bouquet">
+            <div class="product-info">
+                <h3>STUSSY PLUSH HODIE</h3>
+                <div class="price">$50.00</div>
+                <div class="icons">
+                    <i class="fa-regular fa-heart"></i>
+                    <i class="fa-solid fa-cart-shopping"></i>
+                </div>
+            </div>
+        </div>
+
+    </div>
+    
+</body>
+<script>
+        // Simple JS for Heart icon toggle
+        const hearts = document.querySelectorAll('.fa-heart');
+        hearts.forEach(heart => {
+            heart.addEventListener('click', () => {
+                heart.classList.toggle('fa-solid');
+                heart.classList.toggle('fa-regular');
+            });
+        });
+    </script>
+</html>

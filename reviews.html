@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <style>
+    /* HERO */
+    .hero{
+        height:50vh;
+        background:linear-gradient(rgba(0,0,0,.3),rgba(0,0,0,.3)),
+        url(img/reviewbg.webp) center/cover no-repeat;
+        display:flex;
+        justify-content:center;
+        align-items:center;
+        color:white;
+        text-align:center;
+    }
+
+    .hero h1{
+        font-size:42px;
+        animation:fadeDown 1s ease;
+    }
+
+    @keyframes fadeDown{
+        from{opacity:0; transform:translateY(-30px);}
+        to{opacity:1; transform:translateY(0);}
+    }
+
+    /* REVIEWS */
+    .reviews{
+        padding:60px 8%;
+        text-align:center;
+    }
+
+    .reviews h2{
+        color:#ff0000;
+        margin-bottom:40px;
+    }
+
+    .review-grid{
+        display:grid;
+        grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+        gap:25px;
+    }
+
+    .card{
+        background:white;
+        border-radius:15px;
+        padding:25px;
+        box-shadow:0 5px 15px rgba(0,0,0,0.08);
+        transition:.3s;
+        position:relative;
+    }
+
+    .card:hover{
+        transform:translateY(-8px);
+    }
+
+    .card img{
+        width:70px;
+        height:70px;
+        border-radius:50%;
+        margin-bottom:10px;
+    }
+
+    .stars{
+        color:#ffc107;
+        margin:8px 0;
+    }
+
+    /* FORM */
+    .review-form{
+        padding:60px 8%;
+        background:#fafafa;
+    }
+
+    .review-form h2{
+        text-align:center;
+        color:#ff0000;
+        margin-bottom:30px;
+    }
+
+    form{
+        max-width:600px;
+        margin:auto;
+        display:flex;
+        flex-direction:column;
+        gap:15px;
+    }
+
+    input, textarea, select{
+        padding:12px;
+        border-radius:8px;
+        border:1px solid #ddd;
+        font-size:14px;
+    }
+
+    button{
+        padding:12px;
+        background:#ff0000;
+        color:white;
+        border:none;
+        border-radius:8px;
+        font-size:16px;
+        cursor:pointer;
+        transition:.3s;
+    }
+
+    button:hover{
+        background:#ff0000;
+    }
+
+    /* FOOTER */
+    footer{
+        text-align:center;
+        padding:25px;
+        background:#ff0000;
+        color:white;
+    }
+
+    /* MOBILE */
+    @media(max-width:768px){
+        nav ul{
+            display:none;
+            flex-direction:column;
+            position:absolute;
+            right:8%;
+            top:60px;
+            background:white;
+            padding:15px;
+            box-shadow:0 5px 15px rgba(0,0,0,0.1);
+        }
+
+        nav ul.show{
+            display:flex;
+        }
+
+        .menu-btn{
+            display:block;
+        }
+    }
+</style>
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">Clothing Shop</div>
+                <ul id="menu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="product.html">Products</a></li>
+                <li><a href="reviews.html">Reviews</a></li>
+                <li><a href="sevice.html">Services</a></li>
+                <li><a href="FAQ.html">FAQ</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                </ul>
+            <div class="menu-toggle" onclick="toggleMenu()"><i class="fas fa-bars"></i></div>
+        </nav>
+    </header>
+    <!-- HERO -->
+<section class="hero">
+    <h1>What Our Customers Say</h1>
+</section>
+
+<!-- REVIEWS -->
+<section class="reviews">
+    <h2>Customer Testimonials</h2>
+
+    <div class="review-grid">
+
+        <div class="card">
+            <img src="https://randomuser.me/api/portraits/women/65.jpg">
+            <h4>Eliza Aspril</h4>
+            <div class="stars">
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+            </div>
+            <p>"The outfit was absolutely stunning and felt amazing. Perfect for my anniversary!"</p>
+        </div>
+
+        <div class="card">
+            <img src="https://randomuser.me/api/portraits/men/41.jpg">
+            <h4>Dennis Jordan</h4>
+            <div class="stars">
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+            </div>
+            <p>"Fast delivery and beautiful arrangement. My bestfriend loved it!"</p>
+        </div>
+
+        <div class="card">
+            <img src="https://randomuser.me/api/portraits/women/32.jpg">
+            <h4>Angel Reyes</h4>
+            <div class="stars">
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+            </div>
+            <p>"Excellent service and very fresh clothes. Highly recommended!"</p>
+        </div>
+
+    </div>
+</section>
+
+<!-- REVIEW FORM -->
+<section class="review-form">
+    <h2>Leave a Review</h2>
+    <form onsubmit="submitReview(event)">
+        <input type="text" placeholder="Your Name" required>
+        <select required>
+            <option value="">Rating</option>
+            <option>⭐⭐⭐⭐⭐ Excellent</option>
+            <option>⭐⭐⭐⭐ Very Good</option>
+            <option>⭐⭐⭐ Good</option>
+            <option>⭐⭐ Fair</option>
+            <option>⭐ Poor</option>
+        </select>
+        <textarea rows="4" placeholder="Write your review..." required></textarea>
+        <button type="submit">Submit Review</button>
+    </form>
+    </section>
+
+    <footer>
+        © 2026 Clothing Shop | Crafted with love 
+    </footer>
+</body>
+<script>
+    function toggleMenu(){
+        document.getElementById("navLinks").classList.toggle("show");
+    }
+
+    function submitReview(e){
+        e.preventDefault();
+        alert("Thank you for your feedback! ");
+    }
+    </script>
+</html>
